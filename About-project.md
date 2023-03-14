@@ -1,5 +1,3 @@
-# About project
-
 ## Overview
 
 `medved` is a CLI java utility for short text generation in natural language manner
