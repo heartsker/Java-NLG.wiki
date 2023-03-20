@@ -26,13 +26,13 @@ The scope of this utility is limited only by the user's imagination
 
 # User stories
 
-For business - it is a generator of ideas for brainstorming. As a businessman, I need to form new neural connections in my head, so I will use this product for such
+For business it is a generator of ideas for brainstorming. _As a businessman, I need to form new neural connections in my head, so I will use this product for such_
 
-For an artist it is a generator of ideas for painting. As an artist, I need inspiration, which is very lacking in the world right now. I will use this product to transfer the generated text into a work of art.
+For an artist it is a generator of ideas for painting. _As an artist, I need inspiration, which is very lacking in the world right now. I will use this product to transfer the generated text into a work of art._
 
-For a blogger it is a generator of ideas for posts on social networks. As a blogger, I need to keep in touch with my subscribers as well as increase the number of new readers. I will use this product to generate ideas, inspiration for new posts.
+For a blogger it is a generator of ideas for posts on social networks. _As a blogger, I need to keep in touch with my subscribers as well as increase the number of new readers. I will use this product to generate ideas, inspiration for new posts._
 
-For the average user it is a generator of humorous suggestions. As a user I need to kill time between calls or while waiting for something. I would like to somehow relax and relieve my head with something simple and humorous. I will use this product for that.
+For the average user it is a generator of humorous suggestions. _As a user I need to kill time between calls or while waiting for something. I would like to somehow relax and relieve my head with something simple and humorous. I will use this product for that._
 
 If you need ideas, inspiration, humor, and want it fast, this product is for you
 
