@@ -1,9 +1,3 @@
 ## Class Diagram
 
-Here there is a difference from the canonical view of class diagrams. This is done for the convenience of presentation at the workshop
-
-Straight lines are the data transfer pipelines in the project
-
-Dotted lines are additional interaction of classes
-
 ![Class Diagram](https://www.plantuml.com/plantuml/png/hPC_Z-8m4CLxVmfNft0dA2ZH2N4wJYUaBLRBTeZ2IeR88jYHFLdOFtptDNR8Z1VAhHA_yVpox7bPU5GEkqCZFBgkHBaoROT_hK4ueNmNKexNwBIfDrkvXzUZTPKdKROETleapkBQ_cptOFGRL1bY5TvhS9ijft2TWVwqRQDBXTeQ-NCyblzChGtSo4k5oWEA_XcrHmUjioLuRrrMUB2g0fA2qllCnINWFVa_670A0pDvYKW2aCW1N2R0W9rCFkRoIHqlwtMeg1hoMkJxlYI5q0R1xLG9NxhuZAHB9N5c-ub4svUwnDzHdwNEkOp6fpwkXYsfE8ixvp8Lft5d_ebqlv7zwyNgIZP1A7AZFwHFBwEiboudjSTlXK3KIORY9b5bUaOCSVZmkPDsa1F9txLJDifxcYcpmh-CIT2cBkWt8KT4ua58h7v05J36zQXHygoRPPrE4Y-v60tBDIg71UjAWKi3fiI51KKrB9Wpvgk_elnObz-KyVjutWlSDsMAfoUUR06cwWxD9m00)
