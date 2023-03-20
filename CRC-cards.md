@@ -1,3 +1,6 @@
+
+[crc.pdf](https://github.com/heartsker/Java-NLG/files/11023193/crc.pdf)
+
 ```json
 [
   {
