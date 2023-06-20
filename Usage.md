@@ -19,7 +19,7 @@ You can create the image of the medved with your own settings for yourself.
 For example, you have a dataset of jokes, you can create your docker image 
 
 ```
-./run.sh docker-build --dataset <path_to_jokes_dataset> --length <your_number> --depth <your_number> <your_tag>
+./run.sh docker-build --dataset <path_to_jokes_dataset> --maxlength <your_number> --depth <your_number> <your_tag>
 ```
 
 And then use this image
