@@ -43,5 +43,3 @@ We have built an image with our Docker settings with the tag warandpeace, now we
 ```
 ./run.sh docker-run warpeace "it was"
 ```
-
-Translated with www.DeepL.com/Translator (free version)
