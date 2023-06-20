@@ -5,7 +5,7 @@
 Sample usage:
 
 ```shell
-$ medved --keywords 'usd', 'rub', 'investments' --prefix 'New budget rule'
+$ ./run.sh docker-run investments "New budget rule"
 
 > New budget rule 2.0 is comming soon. Do not miss a chance to ride the usd/rub currency pair today
 ```
@@ -14,7 +14,7 @@ $ medved --keywords 'usd', 'rub', 'investments' --prefix 'New budget rule'
 
 **What it is?**
 
-The service is expected to be used to generate short coherent texts with the given prefix and using the given keywords
+The service is expected to be used to generate short coherent texts with the given prompt and using the words from dataset
 
 The generated texts shouldn’t be taken seriously into account
 
