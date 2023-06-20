@@ -9,3 +9,5 @@ Pages:
 - [CRC cards](https://github.com/heartsker/Java-NLG/wiki/CRC-cards)
 
 - [Usage](https://github.com/heartsker/Java-NLG/wiki/Usage)
+
+- [Develop](https://github.com/heartsker/Java-NLG/wiki/Develop)
